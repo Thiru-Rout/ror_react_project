@@ -1,38 +1,1284 @@
-.App {
+body {
+  font-family: "Nunito Sans", sans-serif;
+  font-weight: normal;
+  font-style: normal;
+  font-size: 18px;
+  color: #4d4d4d;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  -webkit-box-sizing: border-box;
+  -moz-box-sizing: border-box;
+  box-sizing: border-box;
+}
+
+img {
+  -webkit-transition: all 0.5s ease;
+  -moz-transition: all 0.5s ease;
+  -ms-transition: all 0.5s ease;
+  -o-transition: all 0.5s ease;
+}
+
+p {
+  line-height: 26px;
+  font-size: 16px;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5 {
+  font-family: "Nunito Sans", sans-serif;
+  font-weight: 700;
+}
+
+h4 {
+  line-height: 1.3;
+}
+
+.wrapper {
+  width: 100%;
+  float: left;
+  margin-top: 70px;
+}
+
+.header-info.sticky {
+  background-color: #fff;
+  padding: 9px 0px 11px;
+}
+
+.header-info {
+  position: fixed;
+  width: 100%;
+  z-index: 111;
+  left: 0;
+  top: 0px;
+  padding: 12px 0px;
+  box-shadow: 0px 0px 30px 0px #dbdbdb;
+  background-color: #fff;
+  -webkit-transition: all 0.3s ease-out;
+  -moz-transition: all 0.3s ease-out;
+  -o-transition: all 0.3s ease-out;
+  transition: all 0.3s ease-out;
+}
+
+.header-container {
+  width: 100%;
+  float: left;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  float: left;
+  width: auto;
+}
+
+.logo img {
+  width: 125px;
+  -webkit-transition: all 0.3s ease-out;
+  -moz-transition: all 0.3s ease-out;
+  -o-transition: all 0.3s ease-out;
+  transition: all 0.3s ease-out;
+  margin-top: 8px;
+}
+
+.navigation {
+  width: auto;
+  float: right;
+  display: flex;
+  align-items: center;
+  margin: 3px 0 0 0;
+  -webkit-transition: all 0.3s ease-out;
+  -moz-transition: all 0.3s ease-out;
+  -o-transition: all 0.3s ease-out;
+  transition: all 0.3s ease-out;
+}
+
+.navigation ul {
+  width: auto;
+  float: left;
+  margin: 0;
+  list-style: none;
+  padding: 0px;
+  display: flex;
+  align-items: center;
+}
+
+.navigation ul li {
+  float: left;
+  margin: 0px 3px;
+  position: relative;
+}
+
+.navigation ul li.menu-item-1697 a {
+  animation: pulse 2s infinite;
+  color: #e12b34;
+  border: 1px solid #e12b34;
+  border-radius: 30px;
+  padding: 4px 16px 3px;
+}
+
+.navigation ul li a {
+  color: #000000;
+  font-size: 15px;
+  padding: 11px 10px 9px;
+  position: relative;
+  display: block;
+  font-family: "Nunito Sans", sans-serif;
+  font-weight: 800;
+  text-transform: uppercase;
+}
+
+.navigation ul li a:hover {
+  color: #e12b34;
+  border-radius: 0;
+}
+
+.navigation ul li ul {
+  position: absolute;
+  left: 0px;
+  display: flex;
+  flex-direction: column;
+  z-index: 56;
+  padding: 0px;
+  transform-origin: 50% 0;
+  transform: scaleY(0) translateZ(0);
+  padding: 0;
+  opacity: 0;
+  width: 257px;
+  transition: transform 0.3s, opacity 0.3s;
+  background: #ffffff;
+  top: 42px;
+  box-shadow: 0px 15px 19px 0px rgb(228 228 228 / 54%);
+  border-radius: 0 0px 30px 30px;
+  padding-bottom: 6px;
+  padding-top: 13px;
+}
+
+.navigation ul li ul li {
+  width: 100%;
+  margin: 0px;
+}
+
+.navigation ul li ul li a {
+  display: block;
+  font-size: 16px;
+  font-weight: normal;
+  font-family: "Nunito Sans", sans-serif;
+  padding: 8px 16px;
+  border-top: 1px solid hwb(0deg 44% 55% / 19%);
+  text-transform: none;
+}
+
+.navigation ul li ul li:first-child a {
+  border: 0px;
+}
+
+.navigation ul li ul li a:hover {
+  border-radius: 0;
+  padding-left: 18px;
+  color: #12bf7c;
+}
+
+.navigation ul li ul li a .fa {
+  float: right;
+  margin: 3px 0 0 0;
+}
+
+.navigation ul li:hover>ul {
+  opacity: 1;
+  transform: scaleY(1) translateZ(0px);
+}
+
+.navigation ul li ul li ul {
+  position: absolute;
+  left: -318px;
+  width: 320px;
+  background: #12bf7c;
+  top: 0;
+  opacity: 0;
+}
+
+.navigation ul li ul li:hover>ul {
+  opacity: 1;
+  transform: scaleY(1) translateZ(0px);
+  -webkit-transform: scaleY(1) translateZ(0px);
+  -moz-transform: scaleY(1) translateZ(0px);
+  -ms-transform: scaleY(1) translateZ(0px);
+  -o-transform: scaleY(1) translateZ(0px);
+}
+
+.head-menu {
+  float: left;
+  width: auto;
+}
+
+.ttd3 {
+  display: none;
+}
+
+.phone-num {
+  float: right;
+  width: auto;
+}
+
+.phone-num a {
+  background: #01613c;
+  float: left;
+  margin-left: 20px;
+  border: 1px solid #01613c;
+  padding: 7px 8px;
+  display: block;
+  color: #fff;
+  font-family: "Nunito Sans", sans-serif;
+  font-weight: 800;
+  font-size: 19px;
+  border-radius: 3px;
+}
+
+.phone-num a:hover {
+  background: #fff;
+  color: #01613c;
+}
+
+.phone-num a.getademo {
+  background: #e12b34;
+  color: #fff;
+  border: 2px solid #e12b34;
+  padding: 8px 12px 9px;
+  font-size: 15px;
+  border-radius: 5px;
+}
+
+.phone-num a.getademo:hover {
+  background: #fff;
+  color: #e12b34;
+}
+
+.phone-num a.getademo.str {
+  background: #fff;
+  color: #e12b34;
+}
+
+.phone-num .calendly-badge-widget {
+  margin-left: 20px;
+}
+
+.calendly-badge-widget {
+  position: static;
+}
+
+.phone-num .calendly-badge-widget .calendly-badge-content {
+  background: #fff !important;
+  color: #e12b34 !important;
+  border: 2px solid #e12b34;
+  padding: 8px 12px 9px;
+  font-size: 15px;
+  border-radius: 5px;
+}
+
+.calendly-badge-widget .calendly-badge-content {
+  background: #e12b34 !important;
+  color: #fff !important;
+  border: 2px solid #e12b34;
+  padding: 8px 12px 9px;
+  font-size: 15px;
+  border-radius: 5px;
+}
+
+.calendly-badge-widget .calendly-badge-content:hover {
+  background: #fff !important;
+  color: #e12b34 !important;
+  border: 2px solid #e12b34;
+  padding: 8px 12px 9px;
+  font-size: 15px;
+  border-radius: 5px;
+}
+
+@-webkit-keyframes pulse {
+  0% {
+    -webkit-box-shadow: 0 0 0 0 rgba(35, 32, 68, 0.6);
+  }
+
+  70% {
+    -webkit-box-shadow: 0 0 0 15px rgba(35, 32, 68, 0);
+  }
+
+  100% {
+    -webkit-box-shadow: 0 0 0 0 rgba(35, 32, 68, 0);
+  }
+}
+
+@keyframes pulse {
+  0% {
+    -moz-box-shadow: 0 0 0 0 rgba(35, 32, 68, 0.6);
+    box-shadow: 0 0 0 0 rgba(35, 32, 68, 0.6);
+  }
+
+  70% {
+    -moz-box-shadow: 0 0 0 15px rgba(35, 32, 68, 0);
+    box-shadow: 0 0 0 15px rgba(35, 32, 68, 0);
+  }
+
+  100% {
+    -moz-box-shadow: 0 0 0 0 rgba(35, 32, 68, 0);
+    box-shadow: 0 0 0 0 rgba(35, 32, 68, 0);
+  }
+}
+
+.getademo-model h3 {
+  font-family: "Nunito Sans", sans-serif;
+  font-size: 24px;
+  margin-bottom: 7px;
+  text-align: center;
+  background: #12bf7c;
+  color: #fffcfc;
+  padding: 20px 10px;
+  margin-top: 0;
+  text-transform: uppercase;
+}
+
+.getademo-model .modal-body {
+  position: relative;
+  padding: 15px 50px;
+}
+
+.getademo-model .sendingbutton,
+.getademo-model button[type="submit"] {
+  border: 1px solid #0aac6d;
+  background: #0aac6d;
+  color: #ffffff;
+  padding: 14px 20px;
+  text-transform: uppercase;
+  font-family: "Nunito Sans", sans-serif;
+  width: 100%;
+  transition: ease all 0.4s;
+  border-radius: 3px;
+  letter-spacing: 1px;
+  font-size: 20px;
+}
+
+.getademo-model button[type="submit"]:hover {
+  color: #0aac6d;
+  background: #fff;
+}
+
+.getademo-model .sendingbutton,
+#gadsubmit {
+  border: 1px solid #0aac6d;
+  background: #0aac6d;
+  color: #ffffff;
+  padding: 14px 20px;
+  text-transform: uppercase;
+  font-family: "Nunito Sans", sans-serif;
+  width: 100%;
+  transition: ease all 0.4s;
+  border-radius: 3px;
+  letter-spacing: 1px;
+  font-size: 20px;
+}
+
+.getademo-model button.close {
+  border: 0;
+  opacity: 1;
+  box-shadow: 0;
+  color: #fff;
+  font-size: 35px;
+  position: absolute;
+  right: 17px;
+  top: 11px;
+}
+
+.mb_ {
+  display: none !important;
+}
+
+.slider_area {
+  background: #fff;
+  width: 100%;
+  padding: 0px 0 0px 0;
+  position: relative;
+}
+
+.slider_area.hm {
+  min-height: 100%;
+  padding-bottom: 50px;
+  padding-top: 50px;
+}
+
+.slider_area2.priceB {
+  padding: 84px 0 0px 0;
+  background: #12bf7c;
+  width: 100%;
+  float: left;
+}
+
+.slider_area._pages._border {
+  border-bottom: 8px solid #f2f7f2;
+  margin-bottom: 30px;
+  padding-bottom: 34px;
+}
+
+.d-flex {
+  display: flex;
+}
+
+.align-center {
+  align-items: center;
+}
+
+.banner-content h1 {
+  font-size: 40px;
+  color: #111;
+  font-family: "Nunito Sans", sans-serif;
+  margin: 0 0 10px 0;
+}
+
+.banner-content h1 span {
+  font-family: "Nunito Sans", sans-serif;
+  display: inline-block;
+  color: #e12b34;
+  /* margin-top: 12px; */
+}
+
+.banner-content p {
+  font-family: "Nunito Sans", sans-serif;
+  font-size: 18px;
+  color: #5f5e5e;
+  line-height: 30px;
+}
+
+.banner-content p span {
+  font-family: "Nunito Sans", sans-serif;
+  display: inline;
+}
+
+.banner-content ul {
+  padding: 10px 0 3px 21px;
+}
+
+.banner-content ul li {
+  margin: 7px 0px;
+  color: #e12b34;
+}
+
+.banner-content ul li span {
+  font-family: "Nunito Sans", sans-serif;
+  color: #12bf7c;
+}
+
+.banner-content ul li strong {
+  font-weight: 700;
+}
+
+.s-cunnekt {
+  margin: 30px 0 0 0;
+}
+
+.s-cunnekt a {
+  border: 2px solid #e12b34;
+  float: left;
+  padding: 12px 20px;
+  margin-right: 10px;
+  border-radius: 5px;
+  color: #fff;
+  background-color: #e12b34;
+  font-weight: 700;
+  font-size: 16px;
+  text-transform: uppercase;
   text-align: center;
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
+.s-cunnekts {
+  border: 2px solid #e12b34;
+  padding: 12px 20px;
+  margin-right: 10px;
+  border-radius: 12px;
+  color: #fff;
+  background-color: #e12b34;
+  font-weight: 700;
+  font-size: 16px;
+  text-transform: uppercase;
+  text-align: center;
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
+.s-cunnekt a .book-text {
+  font-size: 12px;
+  font-weight: 500;
+}
+
+.s-cunnekt a span {
+  font-family: "Nunito Sans", sans-serif;
+  color: #fff;
+}
+
+.s-cunnekt a:hover {
+  background: #fff;
+  color: #e12b34;
+}
+
+.s-cunnekt a:hover span {
+  color: #e12b34;
+}
+
+.s-cunnekt a.btn4 {
+  background: #e12b34;
+  color: #fff;
+}
+
+.s-cunnekt a.btn4:hover {
+  background: #e12b34;
+  color: #fff;
+}
+
+.app-img {
+  width: 80%;
+}
+
+.m-auto {
+  margin: auto;
+}
+
+img {
+  max-width: 100%;
+}
+
+.section_bx3 {
+  width: 100%;
+  background: #fadddd;
+  padding: 50px 0px;
+}
+
+.tailwebs-red {
+  color: #e12b34;
+}
+
+.csd {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+}
+
+.mt-50 {
+  margin-top: 50px !important;
+}
+
+.section_bx2 {
+  width: 100%;
+  padding: 50px 0px;
+}
+
+.section_bx2 h2,
+.h2_heading {
+  text-align: center;
+  font-family: "Nunito Sans", sans-serif;
+}
+
+.section_bx2.po {
+  padding: 0;
+}
+
+.mt-20 {
+  margin-top: 20px;
+}
+
+.mt-30 {
+  margin-top: 30px;
+}
+
+.mt-10 {
+  margin-top: 10px;
+}
+
+.items_bx {
+  background: #fff;
+  padding: 20px;
+  border-radius: 11px;
+  box-shadow: 0 0 4px 0px rgb(0 0 0 / 14%);
+  margin: 10px 0px;
+  text-align: center;
+}
+
+.items_bx svg {
+  fill: #e12b34;
+}
+
+.items_bx h3 {
+  margin: 8px 0 13px 0;
+  font-size: 22px;
+}
+
+.card-style-1 {
+  border-radius: 7px;
+  background-color: rgba(255, 255, 255, 1);
+  box-shadow: 0px 5px 45px 0px rgba(175, 177, 177, 0.57);
+  padding: 30px;
+}
+
+.img-style-1 {
+  box-shadow: 0px 5px 30px 0px rgba(214, 215, 216, 0.57);
+  border-width: 10px 10px 10px 10px;
+  width: 40%;
+  border-radius: 50% 50% 50% 50%;
+  border-color: rgba(255, 255, 255, 1);
+  text-align: center;
+  padding: 10px;
+}
+
+.img-style-1 img {
+  border-radius: 50%;
+}
+
+.hwd {
+  width: 100%;
+  position: relative;
+  list-style: none;
+  padding: 0;
+  margin: 50px 0 50px 0;
+  display: inline-flex;
+  text-align: center;
+}
+
+.hwd:before {
+  background: url("../src/Assets/up-dot.png") no-repeat;
+  position: absolute;
+  left: -10px;
+  top: -25px;
+  content: "";
+  width: 150px;
+  height: 70px;
+}
+
+.hwd:after {
+  background: url("../src/Assets/down-dot.png") no-repeat;
+  position: absolute;
+  right: -10px;
+  bottom: -25px;
+  content: "";
+  width: 150px;
+  height: 70px;
+}
+
+.p-25 {
+  padding: 25px;
+}
+
+.white {
+  color: #fff;
+}
+
+.footer-info {
+  width: 100%;
+  float: left;
+  background: #f2f7f2;
+  padding: 47px 0px 20px;
+}
+
+.footer-info h3 {
+  text-transform: uppercase;
+  font-size: 16px;
+  color: #424141;
+  margin: 3px 0 13px 0;
+}
+
+.footer-info ul li {
+  margin: 3px 0px;
+}
+
+.footer-info ul li a {
+  color: #767676;
+  font-size: 16px;
+}
+
+.footer-info ul {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-info ul li a:hover {
+  color: #111;
+}
+
+.callback-input {
+  position: relative;
+  display: inline-block;
+  width: 100%;
+  height: 50px;
+  border: 0px;
+  box-shadow: 0px 0px 13px 0px #d8d8d8;
+  border-radius: 30px;
+}
+
+
+.callback-input .callback-btn {
+  position: absolute;
+  top: 0;
+  right: 0;
+  background: #e12b34;
+  color: #fff;
+  border: 0;
+  height: 50px;
+  padding: 14px 25px 14px;
+  border-radius: 30px;
+  font-family: "Nunito Sans", sans-serif;
+  cursor: pointer;
+}
+
+.callback-input input {
+  height: 50px;
+  border-radius: 30px;
+  border: none;
+  width: 100%;
+}
+
+.iti {
+  width: 100%;
+}
+
+.iti--allow-dropdown .iti__country-container:hover .iti__selected-country {
+  background-color: transparent !important;
+}
+
+.iti--allow-dropdown .iti__country-container .iti__selected-country {
+  background-color: transparent !important;
+}
+
+.iti--allow-dropdown .iti__country-container:hover {
+  border-radius: 30px !important;
+}
+
+
+
+.iti .iti__country-list {
+  bottom: 100%;
+  /* Position above the input */
+  top: auto;
+  position: absolute;
+  background: #fff;
+  border: var(--iti-border-width) solid var(--iti-border-gray);
+  box-shadow: 1px 1px 4px rgba(0, 0, 0, 0.2);
+  width: 100%;
+}
+
+.iti__dropdown-content {
+  position: absolute;
+  bottom: 100%;
+  top: auto;
+}
+
+#error-msg {
+  position: absolute;
+  /* Position absolutely within the parent */
+  top: -80%;
+  left: 37%;
+  color: #fff;
+  font-size: 16px;
+  /* Text color for error message */
+  background-color: #e12b34;
+  /* Background color for error message */
+  padding: 5px 10px;
+  /* Padding around the text */
+  border-radius: 5px;
+
+}
+
+/* Styling for valid message */
+#valid-msg {
+  position: absolute;
+  /* Position absolutely within the parent */
+  top: -80%;
+  left: 37%;
+  color: #fff;
+  font-size: 16px;
+  /* Text color for valid message */
+  background-color: #4caf50;
+  /* Background color for valid message */
+  padding: 5px 10px;
+  /* Padding around the text */
+  border-radius: 5px;
+  /* Rounded corners */
+
+}
+
+
+/* Add CSS animations for slide-in and fade-out effects */
+@keyframes showError {
+  0% {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+
+  100% {
+    opacity: 1;
+    transform: translateY(0);
   }
 }
 
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
+@keyframes showValid {
+  0% {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+#error-msg2 {
+  position: absolute;
+  /* Position absolutely within the parent */
+  top: -80%;
+  left: 37%;
+  color: #fff;
+  font-size: 16px;
+  /* Text color for error message */
+  background-color: #e12b34;
+  /* Background color for error message */
+  padding: 5px 10px;
+  /* Padding around the text */
+  border-radius: 5px;
+
+}
+
+/* Styling for valid message */
+#valid-msg2 {
+  position: absolute;
+  /* Position absolutely within the parent */
+  top: -80%;
+  left: 37%;
+  color: #fff;
+  font-size: 16px;
+  /* Text color for valid message */
+  background-color: #4caf50;
+  /* Background color for valid message */
+  padding: 5px 10px;
+  /* Padding around the text */
+  border-radius: 5px;
+  /* Rounded corners */
+}
+
+
+/* Add CSS animations for slide-in and fade-out effects */
+@keyframes showError2 {
+  0% {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes showValid2 {
+  0% {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.ft-logo1 {
+  margin-top: 20px;
+}
+
+.copyright-info span a:hover {
+  color: #e12b34;
+}
+
+.copyright-info {
+  font-size: 15px;
+  color: #737373;
+  margin-top: 30px;
+  border-top: 1px solid #dde3dd;
+  padding-top: 20px;
+}
+
+.request-call-back {
+  position: fixed;
+  right: 0;
+  bottom: 0;
+  z-index: 152;
+}
+
+.sticky_btn {
+  position: fixed;
+  right: 10px;
+  top: 40%;
+  z-index: 12;
+  background: #e1e0e0;
+  width: 64px;
+  padding: 20px 12px;
+  border-radius: 30px;
+}
+
+.sticky_btn .btn4 {
+  text-align: center;
+  background: #e12b34;
+  position: relative;
+  color: #fff;
+  border: 0;
+  width: 40px;
+  height: 40px;
+  border-radius: 100%;
+  font-size: 23px;
+  margin: 3px 0;
+}
+
+.sticky_btn a.btn4:hover {
+  background: #219f11;
+}
+
+.sticky_btn a.btn4 {
+  display: inline-block;
+  text-align: center;
+  background: #29a71a;
+  font-size: 28px;
+}
+
+.call_back_btn i {
   display: flex;
-  flex-direction: column;
   align-items: center;
   justify-content: center;
-  font-size: calc(10px + 2vmin);
-  color: white;
 }
 
-.App-link {
-  color: #61dafb;
+.btn4 .bp-tooltip {
+  position: absolute;
+  right: 51px;
+  width: 141px;
+  line-height: 14px;
+  font-size: 13px;
+  text-align: center;
+  background: #333;
+  padding: 6px 15px 4px;
+  z-index: 99;
+  border-radius: 4px;
+  transform-origin: 50% 0;
+  transform: scaleY(0) translateZ(0);
+  opacity: 0;
+  transition: transform .3s, opacity .3s;
+  top: 9px;
+  display: block;
 }
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
+.btn4:hover .bp-tooltip {
+  opacity: 1;
+  transform: scaleY(1) translateZ(0);
+}
+
+.request-call-fields {
+  position: absolute;
+  bottom: 0;
+  z-index: 23;
+  background: #fff4f4;
+  transform: translateY(329px);
+  width: 380px;
+  right: 0;
+  transition: .4s;
+  padding: 20px;
+  box-shadow: 0 0 12px 0 #000;
+  border-radius: 6px 6px 0 0;
+}
+
+.request-call-fields.op {
+  transform: translateY(0);
+}
+
+.request-call-fields h4 {
+  font-size: 22px;
+  color: #e12b34;
+  font-family: "Nunito Sans", sans-serif;
+}
+
+.request-call-fields p {
+  font-size: 14px;
+  line-height: 19px;
+}
+
+.request-call-fields #countrycode {
+  width: 93px;
+  padding: 3px;
+  font-size: 13px;
+  height: 40px;
+  border: 1px solid #ccc;
+  float: left;
+  border-right: 0;
+}
+
+.request-call-fields .textboxS3 {
+  width: 225px;
+  height: 40px;
+  border: 1px solid #ccc;
+  font-size: 13px;
+  padding: 2px 4px 2px 12px;
+  color: #111;
+}
+
+.sbt-btn11 {
+  width: 100%;
+  background: #e12b34;
+  border: 1px solid #ccc;
+  padding: 10px;
+  font-family: "Nunito Sans",
+    sans-serif;
+  text-transform: uppercase;
+  border-radius: 5px;
+  color: #fff;
+  margin-top: 12px;
+  font-size: 17px;
+}
+
+@media screen and (max-width: 991px) {
+  .s-cunnekt a {
+    font-size: 14px;
   }
-  to {
-    transform: rotate(360deg);
+
+  .footer-info {
+    padding: 26px 0px;
+  }
+
+  .navigation {
+    display: block;
+  }
+
+  .navigation ul {
+    position: absolute;
+    left: 0;
+    height: 220px;
+    display: none;
+    top: 57px;
+    width: 100%;
+    transition: ease all 0.4s;
+    text-align: center;
+    float: left;
+    background: #12bf7c;
+  }
+
+  .navigation ul li,
+  .header-info.sticky .navigation ul li {
+    margin: 0px;
+    padding: 5px 0;
+    width: 100%;
+  }
+
+  .navigation {
+    width: auto;
+    float: right;
+    /* margin: 5px 0 0 0; */
+  }
+
+  .navigation ul li a,
+  .header-info.sticky .navigation ul li a {
+    font-size: 16px;
+  }
+
+  .header-info,
+  .header-info.sticky {
+    padding: 11px 0 11px 0px;
+    background: #fff;
+  }
+
+  .header-info,
+  .header-info.sticky {
+    padding: 0 0 5px 0px;
+  }
+
+  .logo {
+    margin-top: 0px;
+  }
+
+  .logo img {
+    width: 117px;
+  }
+
+  .phone-num a.getademo {
+    padding: 10px 8px 8px;
+    text-transform: none;
+    font-size: 13px;
+  }
+
+  .phone-num a.calendly-badge-widget .calendly-badge-content {
+    padding: 10px 8px 8px;
+    text-transform: none;
+    font-size: 13px;
+  }
+
+  .phone-num a {
+    margin-left: 3px;
+  }
+
+  .banner-content {
+    padding: 0;
+  }
+
+  .banner-content h1 {
+    font-size: 30px;
+  }
+}
+
+@media screen and (max-width: 767px) {
+  .ft-logo1 {
+    text-align: center;
+    margin-bottom: 20px;
+  }
+
+    .dx_ {
+      display: none !important;
+    }
+
+  .sticky_btn {
+    top: auto;
+    bottom: 30px;
+  }
+
+  .mt-30-sm {
+    margin-top: 30px;
+  }
+
+  .mt-10-sm {
+    margin-top: 10px;
+  }
+
+  .app-img {
+    margin: 20px 0px;
+    width: 100%;
+  }
+
+  .s-cunnekt a {
+    padding: 12px 10px 11px;
+  }
+
+  .banner-content h1 span {
+    font-family: "Nunito Sans", sans-serif;
+    background: none;
+    color: #e12b34;
+    display: inline-block;
+    padding: 0;
+    /* margin-top: 12px; */
+  }
+
+  .d-block-sm {
+    display: block;
+  }
+
+  .logo img {
+    width: 86px;
+    margin-top: 11px;
+  }
+
+  .ttd3 {
+    display: inline-block;
+    margin-top: 7px;
+    margin-right: 10px;
+  }
+
+  .ttd3 a {
+    color: #12bf7c;
+    font-family: "Nunito Sans", sans-serif;
+    font-size: 14px;
+  }
+
+  .ttd3 {
+    display: none !important;
+  }
+
+  .phone-num a.getademo {
+    padding: 6px 8px 5px;
+    margin-top: 4px;
+  }
+
+  .phone-num .calendly-badge-widget .calendly-badge-content {
+    padding: 6px 8px 5px !important;
+    margin-top: 4px !important;
+  }
+
+  .getademo-model h3 {
+    font-size: 18px;
+    padding: 24px;
+  }
+
+  .getademo-model .modal-body {
+    padding: 4px 16px;
+  }
+
+  .mb_ {
+    display: inline-block !important;
+  }
+
+  .slider_area.hm {
+    padding-bottom: 10px;
+    padding-top: 10px;
+  }
+
+  .slider_area._pages {
+    padding: 35px 0 0px 0;
+    margin-bottom: -1px;
+  }
+
+  .slider_area.hm {
+    padding-left: 0 !important;
+  }
+
+  .hm-slide-bn2 {
+    padding: 0px;
+  }
+
+  .section_bx3 {
+    padding: 30px 0px;
+  }
+
+  .section_bx2 h2,
+  .h2_heading {
+    /* margin: 19px 0 0px 0; */
+    font-size: 26px;
+  }
+
+  .section_bx2 figure {
+    margin-bottom: 30px;
+  }
+
+  .section_bx2 {
+    padding: 30px 0px;
+  }
+
+  .section_bx2 img {
+    height: 100%;
+  }
+
+  .img-style-1 {
+    width: 30%;
+  }
+
+  .hwd {
+    width: 100%;
+    position: relative;
+    list-style: none;
+    padding: 0;
+    margin: 26px 0 20px 0;
+    display: block;
+    text-align: center;
+  }
+}
+
+@media screen and (max-width: 1025px) {
+  .s-cunnekt a {
+    font-size: 12px;
   }
 }
